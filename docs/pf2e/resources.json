@@ -1,0 +1,142 @@
+{
+  "resources": [
+    {
+      "id": "ice_slick_snare__pfum_",
+      "name": "Ice Slick Snare",
+      "path": "resources/item_ice_slick_snare_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.267227+00:00"
+    },
+    {
+      "id": "boom_snare__pfum_",
+      "name": "Boom Snare",
+      "path": "resources/item_boom_snare_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.265340+00:00"
+    },
+    {
+      "id": "moderate_pressure_bomb__pfum_",
+      "name": "Moderate Pressure Bomb",
+      "path": "resources/item_moderate_pressure_bomb_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.269579+00:00"
+    },
+    {
+      "id": "greater_spiderfoot_brew__pfum_",
+      "name": "Greater Spiderfoot Brew",
+      "path": "resources/item_greater_spiderfoot_brew_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.270564+00:00"
+    },
+    {
+      "id": "empathic_cords__pfum_",
+      "name": "Empathic Cords",
+      "path": "resources/item_empathic_cords_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.267005+00:00"
+    },
+    {
+      "id": "demolishing__pfum_",
+      "name": "Demolishing",
+      "path": "resources/item_demolishing_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.266637+00:00"
+    },
+    {
+      "id": "greater_pressure_bomb__pfum_",
+      "name": "Greater Pressure Bomb",
+      "path": "resources/item_greater_pressure_bomb_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.269827+00:00"
+    },
+    {
+      "id": "major_spiderfoot_brew__pfum_",
+      "name": "Major Spiderfoot Brew",
+      "path": "resources/item_major_spiderfoot_brew_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.270762+00:00"
+    },
+    {
+      "id": "wand_of_caustic_effluence__pfum_",
+      "name": "Wand of Caustic Effluence",
+      "path": "resources/item_wand_of_caustic_effluence_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.271386+00:00"
+    },
+    {
+      "id": "librarian_s_baton__pfum_",
+      "name": "Librarian's Baton",
+      "path": "resources/item_librarian_s_baton_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.268818+00:00"
+    },
+    {
+      "id": "conundrum_spectacles__pfum_",
+      "name": "Conundrum Spectacles",
+      "path": "resources/item_conundrum_spectacles_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.266210+00:00"
+    },
+    {
+      "id": "moderate_junk_bomb__pfum_",
+      "name": "Moderate Junk Bomb",
+      "path": "resources/item_moderate_junk_bomb_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.267838+00:00"
+    },
+    {
+      "id": "lesser_spiderfoot_brew__pfum_",
+      "name": "Lesser Spiderfoot Brew",
+      "path": "resources/item_lesser_spiderfoot_brew_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.270355+00:00"
+    },
+    {
+      "id": "greater_conundrum_spectacles__pfum_",
+      "name": "Greater Conundrum Spectacles",
+      "path": "resources/item_greater_conundrum_spectacles_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.266487+00:00"
+    },
+    {
+      "id": "overloaded_brain_grenade__pfum_",
+      "name": "Overloaded Brain Grenade",
+      "path": "resources/item_overloaded_brain_grenade_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.269068+00:00"
+    },
+    {
+      "id": "clinging_ooze_snare__pfum_",
+      "name": "Clinging Ooze Snare",
+      "path": "resources/item_clinging_ooze_snare_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.265681+00:00"
+    },
+    {
+      "id": "greater_junk_bomb__pfum_",
+      "name": "Greater Junk Bomb",
+      "path": "resources/item_greater_junk_bomb_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.268097+00:00"
+    },
+    {
+      "id": "lesser_junk_bomb__pfum_",
+      "name": "Lesser Junk Bomb",
+      "path": "resources/item_lesser_junk_bomb_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.267507+00:00"
+    },
+    {
+      "id": "communication_pendants__pfum_",
+      "name": "Communication Pendants",
+      "path": "resources/item_communication_pendants_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.265931+00:00"
+    },
+    {
+      "id": "lesser_pressure_bomb__pfum_",
+      "name": "Lesser Pressure Bomb",
+      "path": "resources/item_lesser_pressure_bomb_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.269319+00:00"
+    },
+    {
+      "id": "pfum",
+      "name": "source_pfum",
+      "path": "resources/source_source_pfum.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "major_pressure_bomb__pfum_",
+      "name": "Major Pressure Bomb",
+      "path": "resources/item_major_pressure_bomb_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.270123+00:00"
+    },
+    {
+      "id": "major_junk_bomb__pfum_",
+      "name": "Major Junk Bomb",
+      "path": "resources/item_major_junk_bomb_pfum.rpg",
+      "updated_at": "2026-04-20T18:19:34.268344+00:00"
+    }
+  ]
+}

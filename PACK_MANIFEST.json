@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-pfum",
+    "title": "PF2e Source: PATHFINDER: FUMBUS!",
+    "description": "PF2e content pack for source PATHFINDER: FUMBUS!.",
+    "sources": [
+      "pfum"
+    ]
+  },
+  "counts": {
+    "resource_instances": 22,
+    "source_instances": 1
+  }
+}
